@@ -1,16 +1,16 @@
-### 소개
-
----
+## 소개
 
 도커 컴포즈로 깃랩 러너 컨테이너를 띄우고 gitlab executor를 도커로 사용하여 스테이지별로 이미지를 사용하여 진행할 예정입니다.
 
 협업 시 깃랩에 올린 코드를 빌드하고 테스트하는 과정을 자동화하고 MR을 통하여 dev브랜치로 통합되고 최종적으로 main에 머지된 코드들은 gitlab container repository에 이미지를 배포하는 패키징 과정과 배포한 이미지의 컨테이너를 띄우는 배포과정까지 진행할 예정입니다.
 
-![image](https://user-images.githubusercontent.com/84563221/228409678-6642e6b2-d28f-4f8e-aeb2-631ac24b9bc1.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409678-6642e6b2-d28f-4f8e-aeb2-631ac24b9bc1.png" width="70%" height="70%"/>
+</p>
 
-### 버전
+<br>
 
----
+## 버전
 
 각각의 설치 과정과 깃랩 러너 등록 과정은 생략하겠습니다.
 
@@ -18,21 +18,29 @@
 - Docker: 20.10.23
 - Docker Compose 1.29.2
 
-![image](https://user-images.githubusercontent.com/84563221/228408656-c36987b4-269d-4b8d-81e3-bded1c87ea47.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228408656-c36987b4-269d-4b8d-81e3-bded1c87ea47.png" width="60%" height="60%"/>
+</p>
 
-### 빌드
+<br>
 
----
+## 빌드
 
-![image](https://user-images.githubusercontent.com/84563221/228408677-96cd6acb-1762-4aeb-8040-a8f1d83cf541.png) 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228408677-96cd6acb-1762-4aeb-8040-a8f1d83cf541.png" width="60%" height="60%"/>
+</p>
 
 gitlab-ci 파일 작성은 깃랩 에디터를 이용하여 작성하였습니다. 민감정보 관리는 환경변수를 이용하여 관리할 예정입니다.
 
-![image](https://user-images.githubusercontent.com/84563221/228408715-68e2bd03-ca82-4bbb-9d97-bbfeb4d3b42b.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228408715-68e2bd03-ca82-4bbb-9d97-bbfeb4d3b42b.png" width="60%" height="60%"/>
+</p>
 
 상단의 스크립트대로 빌드한 결과입니다.
 
-![image](https://user-images.githubusercontent.com/84563221/228408740-8ceb7484-341e-4726-a742-cc2896a66d8e.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228408740-8ceb7484-341e-4726-a742-cc2896a66d8e.png" width="60%" height="60%"/>
+</p>
 
 ```
 $ git update-index --add --chmod=+x gradlew
@@ -40,19 +48,31 @@ $ git update-index --add --chmod=+x gradlew
 
 윈도우 환경에서 파일 생성 시 기본 권한이 644로 되어있어, 실행 권한이 없어 다음과 같은 에러가 발생하는데, 다음 명령어로 실행 권한을 부여합니다
 
-![image](https://user-images.githubusercontent.com/84563221/228409122-24bab85e-518f-4e13-8c98-398d53452c3e.png) 또한 해당 문제를 해결하기 위해 openjdk 오라클 버전 이미지를 사용해줍니다.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409122-24bab85e-518f-4e13-8c98-398d53452c3e.png" width="50%" height="50%"/>
+</p>
 
-![image](https://user-images.githubusercontent.com/84563221/228409143-c06c9d6e-4e75-4896-8cb3-6cff6328d61a.png)
+또한 해당 문제를 해결하기 위해 openjdk 오라클 버전 이미지를 사용해줍니다.
 
-![image](https://user-images.githubusercontent.com/84563221/228409187-8453ca4b-3c9d-4f19-b111-e07ba13f4262.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409143-c06c9d6e-4e75-4896-8cb3-6cff6328d61a.png" width="70%" height="70%"/>
+</p>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409187-8453ca4b-3c9d-4f19-b111-e07ba13f4262.png" width="70%" height="70%"/>
+</p>
 
 빌드에 성공한 결과입니다. 각자 작업한 코드를 새로 만들어진 브랜치에 올라가면 빌드 과정이 수행되고 ./gradlew build 명령어에는 테스트 과정도 포함되어 빌드와 테스트가 통과된 코드만 MR을 올릴 예정입니다. 테스트 단계에서는 코드 스타일, 코드 커버리지 등을 검증할 예정입니다.
 
-![image](https://user-images.githubusercontent.com/84563221/228409211-35fb4a05-bbe7-43ad-95b3-87dc289200e6.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409211-35fb4a05-bbe7-43ad-95b3-87dc289200e6.png" width="70%" height="70%"/>
+</p>
 
  gitlab-ci.yml 의 각 단계를 통과하지 못한 코드는 MR을 올려도 Merge가 불가능한 것을 알 수 있습니다.
 
-### 테스트
+<br>
+
+## 테스트
 
 테스트 단계에서는 Junit을 통한 유닛테스트와 service 계층의 커버리지 적용을 한 jacoco를 통하여 검증하였습니다. 테스트 단계를 총 2개의 job으로 나누어 진행하였습니다.
 
@@ -92,22 +112,33 @@ coverage:
 
 우선 테스트 job입니다. 빌드 결과물을 가지고 테스트를 진행하고 Junit에서 생성하는 테스트 결과 파일을 넘겨줍니다.
 
-![image](https://user-images.githubusercontent.com/84563221/228409323-587a8e51-adeb-4477-8c23-b23d861551cb.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409323-587a8e51-adeb-4477-8c23-b23d861551cb.png" width="70%" height="70%"/>
+</p>
 
-![image](https://user-images.githubusercontent.com/84563221/228409337-1f15fb9a-d02b-4508-9b3f-b486f6038887.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409337-1f15fb9a-d02b-4508-9b3f-b486f6038887.png" width="50%" height="50%"/>
+</p>
 
-![image](https://user-images.githubusercontent.com/84563221/228409349-f8c6926d-aeb4-46b3-ae40-376490fa9a7a.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409349-f8c6926d-aeb4-46b3-ae40-376490fa9a7a.png" width="50%" height="50%"/>
+</p>
 
 또한 테스트 진행 시 커버리지가 측정되고 결과를 다음과 같이 콘솔창에 찍어주는데, Instruction Coverage를 정규식으로 추출하여 넘겨주면
 
-![image](https://user-images.githubusercontent.com/84563221/228409370-33918d98-f2fd-4a03-b8fa-4b6f457a45c1.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409370-33918d98-f2fd-4a03-b8fa-4b6f457a45c1.png" width="30%" height="30%"/>
+</p>
 
 다음과 같이 커버리지를 시각적으로 확인할 수 있습니다.
----
 
-### 패키징
+<br>
 
-![image](https://user-images.githubusercontent.com/84563221/228409400-89980a5c-13a9-45b4-b4ee-a433a5318ddc.png)
+## 패키징
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409400-89980a5c-13a9-45b4-b4ee-a433a5318ddc.png" width="70%" height="70%"/>
+</p>
 
 테스트를 통과하고 빌드 단계에서 `artifacts` 로 넘어온 `.jar` 파일을 도커 이미지로 빌드하여 사설 레지스트리인 GItlab Container Registry에 넘겨줍니다. 해당 이미지는 배포 단계에서 VM서버에 컨테이너로 배포할 때 사용됩니다.
 
@@ -125,11 +156,11 @@ package:
     - docker push $CI_REGISTRY/mentee/mentee_2023.01/team/weat/gcell-api-server
   only:
     - main
+```
 
+<br>
 
----
-
-### 배포
+## 배포
 
 사설 레지스트리로 올라간 이미지를 서버에 배포하는 방법에는 대략 3가지를 고려해보았습니다.
 
@@ -181,7 +212,9 @@ deploy:
     - docker logout
 ```
 
-![image](https://user-images.githubusercontent.com/84563221/228409611-90afe2b1-e6dd-403d-8a32-c528b492ff3c.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84563221/228409611-90afe2b1-e6dd-403d-8a32-c528b492ff3c.png" width="70%" height="70%"/>
+</p>
 
 배포단계까지 거쳐 모든 단계가 완료되었습니다. 도커로 `CICD 파이프라인`을 구성하며 컨테이너를 더욱 이해할 수 있었고, 팀의 컨벤션을 기준으로 CI를 진행하여 팀의 생산성에 기여하고 CD를 통해 휴먼에러를 방지할 수 있었습니다.
 

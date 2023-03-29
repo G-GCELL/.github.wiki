@@ -40,13 +40,13 @@
 
 - CPU
 
-![cpu(insert)](https://user-images.githubusercontent.com/55526071/219231287-23c2ec91-208b-4fcc-9ff6-e6f265a74303.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413230-6054f71c-8e99-4835-b8f9-b5bdbffa886f.png)
 
 <br/>
 
 - Memory
 
-![memory(insert)](https://user-images.githubusercontent.com/55526071/219231290-58815302-a399-4e8d-825f-d7dd6e999ed1.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413254-0cb35937-fd2f-4d79-a268-82674bca0467.png)
 
 삽입되는 데이터의 양에 따라 메모리 및 **CPU 사용율이 증가하거나 누적되지 않음**을 확인
 

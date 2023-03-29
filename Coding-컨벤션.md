@@ -10,15 +10,21 @@
 
 2. 인텔리제이 실행 후 상단에 파일 > 설정 > 코드 스타일로 이동
 
-![image](https://user-images.githubusercontent.com/75138553/228409779-d38e7fc4-0250-492e-9789-347e23bd09bb.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/75138553/228409779-d38e7fc4-0250-492e-9789-347e23bd09bb.png" width="70%" height="70%"/>
+</p>
 
 3. 구성표 옆 톱니 모양 클릭 후 구성표 가져오기 > Intellij IDEA 코드 스타일 XML로 이동 후 저장한 XML 파일 선택 후 확인
 
-![image](https://user-images.githubusercontent.com/75138553/228409799-253740d6-1073-4fc6-8f4d-2cf4fadeac52.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/75138553/228409799-253740d6-1073-4fc6-8f4d-2cf4fadeac52.png" width="70%" height="70%"/>
+</p>
 
 4. 구성표에서 추가한 코드 스타일 선택 후 적용
 
-![image](https://user-images.githubusercontent.com/75138553/228409808-8e09f44a-580d-4f28-8935-072ff8ddfc20.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/75138553/228409808-8e09f44a-580d-4f28-8935-072ff8ddfc20.png" width="70%" height="70%"/>
+</p>
 
 5. 코드를 Ctrl + A 로 전체 선택 후 Ctrl + Alt + L 을 통해 정렬
 

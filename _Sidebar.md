@@ -29,7 +29,7 @@
 
 ---
 
-:tools: 기술 스택
+🛠 기술 스택
 
 - [:hammer: Java DA](https://github.com/G-GCELL/.github/wiki/Java-DA)
 - [:rabbit2: RabbitMQ](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/RabbitMQ)

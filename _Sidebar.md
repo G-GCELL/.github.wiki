@@ -8,11 +8,11 @@
 
 ### :books: 설계 문서
 
-- #### [:page_with_curl: 요구사항 명세서](https://docs.google.com/spreadsheets/d/1sZms-CoKpyDvryc4lnpZ8AOscWJm_DpzByNb-fUxKpM/edit?usp=sharing)
-- #### [:bookmark_tabs: 시스템 아키텍처](https://github.com/G-GCELL/.github/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-- #### [:clipboard: API 명세서](https://documenter.getpostman.com/view/8575595/2s93JzM1dz)
-- #### [🧾 시퀀스 다이어그램](https://github.com/G-GCELL/.github/wiki/%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
-- #### [:floppy_disk: ERD](https://github.com/G-GCELL/.github/wiki/ERD)
+#### [:page_with_curl: 요구사항 명세서](https://docs.google.com/spreadsheets/d/1sZms-CoKpyDvryc4lnpZ8AOscWJm_DpzByNb-fUxKpM/edit?usp=sharing)
+#### [:bookmark_tabs: 시스템 아키텍처](https://github.com/G-GCELL/.github/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+#### [:clipboard: API 명세서](https://documenter.getpostman.com/view/8575595/2s93JzM1dz)
+#### [🧾 시퀀스 다이어그램](https://github.com/G-GCELL/.github/wiki/%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+#### [:floppy_disk: ERD](https://github.com/G-GCELL/.github/wiki/ERD)
 
 ---
 

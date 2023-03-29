@@ -1,8 +1,12 @@
-## [:house: Home](https://github.com/G-GCELL/.github/wiki)
+### [:house: Home](https://github.com/G-GCELL/.github/wiki)
 
-## [:gear: 개발 환경](https://github.com/G-GCELL/.github/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
+---
 
-## :books: 설계 문서
+### [:gear: 개발 환경](https://github.com/G-GCELL/.github/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
+
+---
+
+### :books: 설계 문서
 
 - #### [:page_with_curl: 요구사항 명세서](https://docs.google.com/spreadsheets/d/1sZms-CoKpyDvryc4lnpZ8AOscWJm_DpzByNb-fUxKpM/edit?usp=sharing)
 - #### [:bookmark_tabs: 시스템 아키텍처](https://github.com/G-GCELL/.github/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)

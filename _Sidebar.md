@@ -36,13 +36,13 @@
 - [:bar_chart: Java FastExcel](https://github.com/G-GCELL/.github/wiki/Java-FastExcel)
 - [:wrench: SSE](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/SSE-%EC%A0%95%EB%A6%AC)
 - [:whale: Docker](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Docker)
-- [🧱 MinIO](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/MinIO)
+- [🧱 MinIO](https://github.com/G-GCELL/.github/wiki/MinIO)
 - <span dir="">🔍</span>[JaCoCo](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80)
-- [:8ball: QueryDSL](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/QueryDSL)
-- [🛫 Gitlab Ci](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%EA%B9%83%EB%9E%A9-ci)
-- [:cat2: Loki Stack](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Loki-Stack-(-Promtail,-Loki,-Grafana-))
+- [:8ball: QueryDSL](https://github.com/G-GCELL/.github/wiki/QueryDSL)
+- [🛫 Gitlab Ci](https://github.com/G-GCELL/.github/wiki/gitlab-ci)
+- [:cat2: Loki Stack](https://github.com/G-GCELL/.github/wiki/Loki-Stack-(-Promtail,-Loki,-Grafana-))
 - [🎞 Spring AOP](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Spring-AOP)
-- [:pager: Prometheus, Grafana](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Prometheus,-Grafana)
+- [:pager: Prometheus, Grafana](https://github.com/G-GCELL/.github/wiki/Prometheus,-Grafana)
 ---
 
 [:dart: **트러블 슈팅**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%F0%9F%8E%AF-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)

@@ -18,14 +18,13 @@
 
 :loudspeaker: 팀 컨벤션
 
-- [:closed_book: Issue 작성 가이드](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
-- [:green_book: MR 작성 가이드](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/MR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
-- [:blue_book: Coding 컨벤션](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Coding-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [:orange_book: Commit 컨벤션](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [:deciduous_tree: Branch 전략](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Branch-%EC%A0%84%EB%9E%B5)
-- [:file_folder: 디렉토리 구조](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
-- [:no_entry_sign: Status 규칙](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/CustomStatus-%EA%B7%9C%EC%B9%99)
-- [📜 Log Format](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Log-Format)
+- [:closed_book: Issue 작성 가이드](https://github.com/G-GCELL/.github/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [:green_book: MR 작성 가이드](https://github.com/G-GCELL/.github/wiki/MR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [:blue_book: Coding 컨벤션](https://github.com/G-GCELL/.github/wiki/Coding-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [:orange_book: Commit 컨벤션](https://github.com/G-GCELL/.github/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [:deciduous_tree: Branch 전략](https://github.com/G-GCELL/.github/wiki/Branch-%EC%A0%84%EB%9E%B5)
+- [:no_entry_sign: Status 규칙](https://github.com/G-GCELL/.github/wiki/CustomStatus-%EA%B7%9C%EC%B9%99)
+- [📜 Log Format](https://github.com/G-GCELL/.github/wiki/Log-Format)
 
 ---
 

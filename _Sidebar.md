@@ -36,7 +36,7 @@
 - [:wrench: SSE](https://github.com/G-GCELL/.github/wiki/SSE-%EC%A0%95%EB%A6%AC)
 - [:whale: Docker](https://github.com/G-GCELL/.github/wiki/Docker)
 - [🧱 MinIO](https://github.com/G-GCELL/.github/wiki/MinIO)
-- <span dir="">🔍</span>[JaCoCo](https://github.com/G-GCELL/.github/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80)
+- [🔍 JaCoCo](https://github.com/G-GCELL/.github/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80)
 - [:8ball: QueryDSL](https://github.com/G-GCELL/.github/wiki/QueryDSL)
 - [🛫 Gitlab Ci](https://github.com/G-GCELL/.github/wiki/gitlab-ci)
 - [:cat2: Loki Stack](https://github.com/G-GCELL/.github/wiki/Loki-Stack-(-Promtail,-Loki,-Grafana-))

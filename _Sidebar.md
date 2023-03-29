@@ -32,7 +32,7 @@
 🛠 기술 스택
 
 - [:hammer: Java DA](https://github.com/G-GCELL/.github/wiki/Java-DA)
-- [:rabbit2: RabbitMQ](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/RabbitMQ)
+- [:rabbit2: RabbitMQ](https://github.com/G-GCELL/.github/wiki/RabbitMQ)
 - [:bar_chart: Java FastExcel](https://github.com/G-GCELL/.github/wiki/Java-FastExcel)
 - [:wrench: SSE](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/SSE-%EC%A0%95%EB%A6%AC)
 - [:whale: Docker](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Docker)

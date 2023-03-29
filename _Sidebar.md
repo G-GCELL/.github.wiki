@@ -1,4 +1,4 @@
-[:house: Home](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Home)
+[:house: Home](https://github.com/G-GCELL/.github/wiki)
 
 ---
 

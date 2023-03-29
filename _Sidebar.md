@@ -33,10 +33,10 @@
 - [:hammer: Java DA](https://github.com/G-GCELL/.github/wiki/Java-DA)
 - [:rabbit2: RabbitMQ](https://github.com/G-GCELL/.github/wiki/RabbitMQ)
 - [:bar_chart: Java FastExcel](https://github.com/G-GCELL/.github/wiki/Java-FastExcel)
-- [:wrench: SSE](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/SSE-%EC%A0%95%EB%A6%AC)
-- [:whale: Docker](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Docker)
+- [:wrench: SSE](https://github.com/G-GCELL/.github/wiki/SSE-%EC%A0%95%EB%A6%AC)
+- [:whale: Docker](https://github.com/G-GCELL/.github/wiki/Docker)
 - [🧱 MinIO](https://github.com/G-GCELL/.github/wiki/MinIO)
-- <span dir="">🔍</span>[JaCoCo](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80)
+- <span dir="">🔍</span>[JaCoCo](https://github.com/G-GCELL/.github/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80)
 - [:8ball: QueryDSL](https://github.com/G-GCELL/.github/wiki/QueryDSL)
 - [🛫 Gitlab Ci](https://github.com/G-GCELL/.github/wiki/gitlab-ci)
 - [:cat2: Loki Stack](https://github.com/G-GCELL/.github/wiki/Loki-Stack-(-Promtail,-Loki,-Grafana-))
@@ -44,19 +44,19 @@
 - [:pager: Prometheus, Grafana](https://github.com/G-GCELL/.github/wiki/Prometheus,-Grafana)
 ---
 
-### [:dart: **트러블 슈팅**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%F0%9F%8E%AF-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+### [:dart: **트러블 슈팅**](https://github.com/G-GCELL/.github/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 
 ---
 
-### [:pencil: **회의록**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+### :pencil: **회의록**
 
 - <details>  
   <summary>프로젝트 1주차</summary>
   <div markdown="1">
 
-  - [01/18](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/01/01%EC%9B%94-18%EC%9D%BC)
-  - [01/19](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/01%EC%9B%94-19%EC%9D%BC)
-  - [01/20](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/01%EC%9B%94-20%EC%9D%BC)
+  - [01/18](https://github.com/G-GCELL/.github/wiki/01%EC%9B%94-18%EC%9D%BC)
+  - [01/19](https://github.com/G-GCELL/.github/wiki/01%EC%9B%94-19%EC%9D%BC)
+  - [01/20](https://github.com/G-GCELL/.github/wiki/01%EC%9B%94-20%EC%9D%BC)
   </div>
   </details>
 
@@ -64,7 +64,7 @@
   <summary>프로젝트 2주차</summary>
   <div markdown="1">
 
-  - [01/25](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/01%EC%9B%94-25%EC%9D%BC)
+  - [01/25](https://github.com/G-GCELL/.github/wiki/01%EC%9B%94-25%EC%9D%BC)
   </div>
   </details>
 
@@ -72,9 +72,9 @@
   <summary>프로젝트 3주차</summary>
   <div markdown="1">
 
-  - [01/30](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/01%EC%9B%94-30%EC%9D%BC)
-  - [02/01](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/02%EC%9B%94-01%EC%9D%BC)
-  - [02/02](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/02%EC%9B%94-02%EC%9D%BC)
+  - [01/30](https://github.com/G-GCELL/.github/wiki/01%EC%9B%94-30%EC%9D%BC)
+  - [02/01](https://github.com/G-GCELL/.github/wiki/02%EC%9B%94-01%EC%9D%BC)
+  - [02/02](https://github.com/G-GCELL/.github/wiki/02%EC%9B%94-02%EC%9D%BC)
   </div>
   </details>
 
@@ -83,7 +83,7 @@
   <summary>프로젝트 4주차</summary>
   <div markdown="1">
 
-  - [02/09 위클리 미팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/02%EC%9B%94-09%EC%9D%BC-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85)
+  - [02/09 위클리 미팅](https://github.com/G-GCELL/.github/wiki/02%EC%9B%94-09%EC%9D%BC-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85)
   </div>
   </details>
 
@@ -91,7 +91,7 @@
   <summary>프로젝트 5주차</summary>
   <div markdown="1">
 
-  - [02/16 위클리 미팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/02%EC%9B%94-16%EC%9D%BC-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85)
+  - [02/16 위클리 미팅](https://github.com/G-GCELL/.github/wiki/02%EC%9B%94-16%EC%9D%BC-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85)
   </div>
   </details>
 
@@ -99,7 +99,7 @@
   <summary>프로젝트 6주차</summary>
   <div markdown="1">
 
-    - [02/23 위클리 미팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/02%EC%9B%94-23%EC%9D%BC-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85)
+    - [02/23 위클리 미팅](https://github.com/G-GCELL/.github/wiki/02%EC%9B%94-23%EC%9D%BC-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85)
   </div>
   </details>
 
@@ -107,7 +107,7 @@
   <summary>프로젝트 7주차</summary>
   <div markdown="1">
 
-    - [03/02 위클리 미팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/03%EC%9B%94-02%EC%9D%BC-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85)
+    - [03/02 위클리 미팅](https://github.com/G-GCELL/.github/wiki/03%EC%9B%94-02%EC%9D%BC-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85)
   </div>
   </details>
 
@@ -115,6 +115,6 @@
   <summary>프로젝트 8주차</summary>
   <div markdown="1">
 
-    - [03/09 위클리 미팅](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/03/09-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85(Aiden))
+    - [03/09 위클리 미팅](https://github.com/G-GCELL/.github/wiki/09-%EC%9C%84%ED%81%B4%EB%A6%AC-%EB%AF%B8%ED%8C%85(Aiden))
   </div>
   </details>

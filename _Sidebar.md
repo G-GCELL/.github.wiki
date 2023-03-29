@@ -8,15 +8,15 @@
 
 ### :books: 설계 문서
 
-* #### [:page_with_curl: 요구사항 명세서](https://docs.google.com/spreadsheets/d/1sZms-CoKpyDvryc4lnpZ8AOscWJm_DpzByNb-fUxKpM/edit?usp=sharing)
-* #### [:bookmark_tabs: 시스템 아키텍처](https://github.com/G-GCELL/.github/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-* #### [:clipboard: API 명세서](https://documenter.getpostman.com/view/8575595/2s93JzM1dz)
-* #### [🧾 시퀀스 다이어그램](https://github.com/G-GCELL/.github/wiki/%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
-* #### [:floppy_disk: ERD](https://github.com/G-GCELL/.github/wiki/ERD)
+- [:page_with_curl: 요구사항 명세서](https://docs.google.com/spreadsheets/d/1sZms-CoKpyDvryc4lnpZ8AOscWJm_DpzByNb-fUxKpM/edit?usp=sharing)
+- [:bookmark_tabs: 시스템 아키텍처](https://github.com/G-GCELL/.github/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [:clipboard: API 명세서](https://documenter.getpostman.com/view/8575595/2s93JzM1dz)
+- [🧾 시퀀스 다이어그램](https://github.com/G-GCELL/.github/wiki/%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [:floppy_disk: ERD](https://github.com/G-GCELL/.github/wiki/ERD)
 
 ---
 
-:loudspeaker: 팀 컨벤션
+### :loudspeaker: 팀 컨벤션
 
 - [:closed_book: Issue 작성 가이드](https://github.com/G-GCELL/.github/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [:green_book: MR 작성 가이드](https://github.com/G-GCELL/.github/wiki/MR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
@@ -28,7 +28,7 @@
 
 ---
 
-🛠 기술 스택
+### 🛠 기술 스택
 
 - [:hammer: Java DA](https://github.com/G-GCELL/.github/wiki/Java-DA)
 - [:rabbit2: RabbitMQ](https://github.com/G-GCELL/.github/wiki/RabbitMQ)
@@ -44,11 +44,11 @@
 - [:pager: Prometheus, Grafana](https://github.com/G-GCELL/.github/wiki/Prometheus,-Grafana)
 ---
 
-[:dart: **트러블 슈팅**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%F0%9F%8E%AF-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+### [:dart: **트러블 슈팅**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%F0%9F%8E%AF-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 
 ---
 
-[:pencil: **회의록**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+### [:pencil: **회의록**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 - <details>  
   <summary>프로젝트 1주차</summary>

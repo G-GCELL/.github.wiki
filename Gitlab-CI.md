@@ -55,11 +55,11 @@ $ git update-index --add --chmod=+x gradlew
 또한 해당 문제를 해결하기 위해 openjdk 오라클 버전 이미지를 사용해줍니다.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/84563221/228409143-c06c9d6e-4e75-4896-8cb3-6cff6328d61a.png" width="70%" height="70%"/>
+<img src="https://user-images.githubusercontent.com/84563221/228409143-c06c9d6e-4e75-4896-8cb3-6cff6328d61a.png" width="80%" height="80%"/>
 </p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/84563221/228409187-8453ca4b-3c9d-4f19-b111-e07ba13f4262.png" width="70%" height="70%"/>
+<img src="https://user-images.githubusercontent.com/84563221/228409187-8453ca4b-3c9d-4f19-b111-e07ba13f4262.png" width="80%" height="80%"/>
 </p>
 
 빌드에 성공한 결과입니다. 각자 작업한 코드를 새로 만들어진 브랜치에 올라가면 빌드 과정이 수행되고 ./gradlew build 명령어에는 테스트 과정도 포함되어 빌드와 테스트가 통과된 코드만 MR을 올릴 예정입니다. 테스트 단계에서는 코드 스타일, 코드 커버리지 등을 검증할 예정입니다.

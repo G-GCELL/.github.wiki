@@ -11,3 +11,7 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/62663502/228408580-8db80caf-dbdf-429c-8f87-3d95d4770327.PNG" width="70%" height="70%"/>
 </p>
+
+## 2. 프로젝트 결과
+![image](https://user-images.githubusercontent.com/75138553/228413178-da2de54b-ccfb-4ea2-9ef2-a23f192ab885.png)
+

@@ -107,11 +107,11 @@ JVM Max Heap Size - **1024MB**
 
 - **cpu**
 
-![no-flush(cpu)](https://user-images.githubusercontent.com/55526071/220800729-52d11203-904c-409b-9834-1ffab7bd1a55.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413364-93d21e4f-1ecb-4a78-9fa5-a6b32a868958.png)
 
 - **memory**
 
-![no-flush(memory)](https://user-images.githubusercontent.com/55526071/220800730-37ea50dc-bd61-42c9-a954-a88118749a1b.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413375-968df486-d1e9-4208-b551-478d3808ca68.png)
 
 <br/><br/>
 
@@ -123,11 +123,11 @@ JVM Max Heap Size - **1024MB**
 
 - **cpu**
 
-![flush(cpu)](https://user-images.githubusercontent.com/55526071/220797144-a0a22766-a7bf-4e92-8755-c9173749f1f0.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413396-b3faf583-f70e-4377-99c7-5d7b4b799c89.png)
 
 - **memory**
 
-![flush(memory)](https://user-images.githubusercontent.com/55526071/220797147-6f677861-1dab-4cb1-941e-6d8026a12e37.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413416-01cf9b66-14ba-47a7-bae0-152febbe084d.png)
 
 - 성능 최적화 후 **Cpu 사용률 13% 감소** 및 **Heap Memory 사용량 40%** 감소
 

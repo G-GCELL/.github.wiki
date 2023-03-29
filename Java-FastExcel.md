@@ -10,7 +10,7 @@
 
 즉, 실제 **엑셀 생성 진행률을 보다 정확** 하게 사용자에게 제공할 수 있음.
 
-![fastexcel](https://user-images.githubusercontent.com/36028424/40173202-9a03d68a-5a03-11e8-9968-6b7e3b4f8a1b.png)
+![image](https://user-images.githubusercontent.com/55526071/228413943-87e8d314-6ea5-43fb-a85d-34023b949cf9.png)
 
 ### 다른 대안으로는..
 
@@ -104,7 +104,7 @@ public void makeDataSetExcelWithPOI(int number) throws FileNotFoundException {
 }
 ```
 
-![poi_result](https://user-images.githubusercontent.com/55526071/216202223-c24598db-94cd-4f94-aafc-72e980e26fcb.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413972-d38de8b5-e73e-468f-a42f-1315ecc80d0b.png)
 
 - FastExcel
 
@@ -161,7 +161,7 @@ public void makeDataSetExcelWithFastExcel(int number) throws FileNotFoundExcepti
 }
 ```
 
-![fast_result](https://user-images.githubusercontent.com/55526071/216202323-a03fde66-6a43-4d50-aeef-4ca828a843ca.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413995-fbaea121-ea51-46e0-bd47-cd03fa59e152.png)
 
 ---
 

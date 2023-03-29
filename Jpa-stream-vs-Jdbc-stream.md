@@ -67,7 +67,7 @@ void init() {
 ```
 <br/>
 
-![init_data](https://user-images.githubusercontent.com/55526071/215494561-2bc8e0ed-9d91-495d-aeb2-6d8540160877.png)
+![image](https://user-images.githubusercontent.com/55526071/228412227-088bde5f-b606-4e9b-989a-bcac5c68fe13.png)
 
 ---
 
@@ -83,7 +83,7 @@ void init() {
 
 JVM의 기본 힙 크기를 확인한 결과 약 **256,000,000 바이트** 이므로
 
-![heapsize](https://user-images.githubusercontent.com/55526071/215494649-95d66e71-e8c7-431b-8999-89441d9274b0.png)
+![image](https://user-images.githubusercontent.com/55526071/228412248-89d3a1ea-65f4-4c55-a60f-29415456e6a7.png)
 
 **최대 8개의 스레드**를 감당할 것으로 예상하였습니다.
 
@@ -135,7 +135,7 @@ void multiThreadTest() throws InterruptedException {
 
 우선 하나의 스레드만 생성하여 테스트를 수행하였습니다.
 
-![result1](https://user-images.githubusercontent.com/55526071/215494754-bf06df75-1fe0-4734-8793-e285420dedae.png) \
+![image](https://user-images.githubusercontent.com/55526071/228412284-5c4fefc7-3444-4f20-9f89-9eaf910399f7.png)
 예상대로 문제 없이 수행되는 것을 확인하였습니다. 
 
 <br/>
@@ -177,7 +177,7 @@ void parallelCheckWithList() throws InterruptedException {
 
 <br/>
 
-![outofmemory](https://user-images.githubusercontent.com/55526071/215494898-5754bbaa-4f0d-4302-b58e-305e3f4fb61d.png)
+![image](https://user-images.githubusercontent.com/55526071/228412306-efdb99e9-648f-4a48-963e-48b1b85318b6.png)
 
 - **영속성 컨텍스트 및 다른 메모리를 쓰는 작업**으로 인해 예상보다 적은 스레드만 수행
 
@@ -211,7 +211,7 @@ void parallelCheckWithList() throws InterruptedException {
 
 :loud_sound: **데이터 베이스 연결 최대 대기 시간은 3분으로 설정**
 
-![timeout](https://user-images.githubusercontent.com/55526071/215495028-3578d15e-8371-44ac-b04c-758586150d7f.png)
+![image](https://user-images.githubusercontent.com/55526071/228412334-3b3c20be-6b05-4593-9b62-a88e0a169c97.png)
 
 <br/>
 
@@ -237,7 +237,7 @@ public void travelWithStream() {
 
 역시 1개의 스레드부터 수행하여 문제 없이 통과하는 것을 확인하였습니다.
 
-![done2](https://user-images.githubusercontent.com/55526071/215495279-38ee42b2-dccb-47e1-9107-40c8dcf54e10.jpg)
+![image](https://user-images.githubusercontent.com/55526071/228412355-4eada56c-d9fb-4608-82b5-26d98a4069e5.png)
 
 <br/><br/>
 
@@ -245,15 +245,15 @@ public void travelWithStream() {
 
 - 50개
 
-![result2 1](https://user-images.githubusercontent.com/55526071/215495080-51904d82-c9cd-40b8-ae4d-cecad58a98c7.png)
+![image](https://user-images.githubusercontent.com/55526071/228412379-ca22f3d5-368c-469a-933a-113699e69008.png)
 
 - 100개
 
-![result2 1](https://user-images.githubusercontent.com/55526071/215495080-51904d82-c9cd-40b8-ae4d-cecad58a98c7.png)
+![image](https://user-images.githubusercontent.com/55526071/228412397-1f3f16fc-dde2-413a-9b85-35d4e1f1f76c.png)
 
 - 150개
 
-![result4](https://user-images.githubusercontent.com/55526071/215495703-9c0940b7-3233-461d-a76d-0b005130d520.png) \
+![image](https://user-images.githubusercontent.com/55526071/228412419-5a150100-1c90-41b7-b63c-a945cd2869b0.png)
 **150개**의 스레드를 수행하였을 때 **데이터베이스 커넥션 타임 아웃**이 발생하였고,
 
 메세지를 세어 본 결과 **112개의 스레드 까지만 정상 수행**된 것을 확인하였습니다.
@@ -316,15 +316,15 @@ spring:
 
 - 150개
 
-![result5](https://user-images.githubusercontent.com/55526071/215495837-90e3450e-163b-451b-8bd5-5299e1f33d98.png)
+![image](https://user-images.githubusercontent.com/55526071/228412452-75a6cee0-0309-4bfc-b4a3-1982f9276068.png)
 
 - 300개
 
-![result6](https://user-images.githubusercontent.com/55526071/215495830-0329738d-aafe-483d-9fea-482c99e71a69.png)
+![image](https://user-images.githubusercontent.com/55526071/228412473-0492bd33-31c1-4c3c-af08-3ee94f210428.png)
 
 - 400개
 
-![result7](https://user-images.githubusercontent.com/55526071/215495835-aae5b086-4c85-4d4a-8747-a2c698f06706.png) \
+![image](https://user-images.githubusercontent.com/55526071/228412488-24d643b7-391c-4bd3-9cb4-1808a878d7a0.png)
 jdbc의 경우, 최대 378개의 스레드 까지 견딜 수 있음을 확인하였습니다.
 
 <br/><br/>
@@ -385,7 +385,7 @@ jdbc의 경우, 최대 378개의 스레드 까지 견딜 수 있음을 확인하
 
 - **default 스레드 풀(10개) = 395개 스레드 감당**
 
-![pool_result1](https://user-images.githubusercontent.com/55526071/215927242-1a6d8297-0cbd-47b3-8ffd-593791fc0349.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228412514-7ca885c0-7d40-4e09-aeae-011ef5ebf8d9.png)
 
 - **스레드 풀 20개 = 380개 스레드 감당**
 
@@ -405,7 +405,7 @@ jdbc의 경우, 최대 378개의 스레드 까지 견딜 수 있음을 확인하
       maximum-pool-size: 30
 ```
 
-![pool_result3](https://user-images.githubusercontent.com/55526071/215929258-6996db8b-bec3-47c5-986d-3717b2504dc6.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228412562-4437487b-e9fd-4748-8071-a596bae40be0.png)
 
 <br/><br/>
 

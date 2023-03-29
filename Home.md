@@ -7,3 +7,7 @@
 ## 2. 프로젝트 일정
 ### 프로젝트 마일스톤
 👉 [마일스톤](https://mentoring-gitlab.gabia.com/groups/mentee/mentee_2023.01/team/weat/-/milestones)
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/62663502/228408580-8db80caf-dbdf-429c-8f87-3d95d4770327.PNG" width="70%" height="70%"/>
+</p>

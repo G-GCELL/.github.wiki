@@ -71,7 +71,7 @@
 
 1. `POST /api/dataset` 방식으로 **csv**파일과 삭제 대상 연월(`YearMonth`)을 전달합니다.
 
-![1](https://user-images.githubusercontent.com/55526071/224542349-900ec992-12d8-4ee2-849c-d78bb8f8ab0d.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413646-5b55c9bd-ff5c-4c1c-b2a3-30e920e840c5.png)
 
 2. **API**서버는 스토리지 서버로 **csv**파일을 전송하고 이름과 삭제 연월을 메세지로 **Excel**서버로 전송합니다.
 - 위 과정에서 파일 이름에 현재 일월 시간을 추가합니다(`yyMMdd-HHmmss_{fileName}`) 
@@ -92,13 +92,13 @@
 
 여러 인스턴스 중 **하나의 컨슈머에게만 메세지를 전송**하는 방식입니다.
 
-![2](https://user-images.githubusercontent.com/55526071/224543204-df5592c9-f345-43f9-bd18-4eab645e5609.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413680-941fb894-f9c3-4f3b-a516-0e6fb811c6bf.png)
 
 또한 통신하는 하나의 **컨슈머가 장애 상태**일 경우,
 
 **대기하고 있는 다른 컨슈머에게 메세지를 전송**하는 방식으로 동작합니다.
 
-![3](https://user-images.githubusercontent.com/55526071/224543286-088c4fa9-8a91-4ff3-8d33-f790aec44187.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413700-1589d9af-be36-4736-81f4-1400a0f2b8ad.png)
 
 따라서 SAC 방식에 **메세지 처리 단위를 1개로 지정**함으로써 위에 명시한
 
@@ -132,7 +132,7 @@
 
 - 로그를 통해 걸린 시간과 완료 여부를 확인할 수 있음
 
-![123](https://user-images.githubusercontent.com/55526071/224924117-5de12b1d-ea3e-4c46-b822-56594def04ba.PNG)
+![image](https://user-images.githubusercontent.com/55526071/228413734-c595bc9a-7c93-4100-9a83-2cdcb7d1a334.png)
 
 ---
 

@@ -39,10 +39,10 @@
 - [🧱 MinIO](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/MinIO)
 - <span dir="">🔍</span>[JaCoCo](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80)
 - [:8ball: QueryDSL](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/QueryDSL)
-- [:airplane_departure: Gitlab Ci](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%EA%B9%83%EB%9E%A9-ci)
+- [🛫 Gitlab Ci](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%EA%B9%83%EB%9E%A9-ci)
 - [:cat2: Loki Stack](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Loki-Stack-(-Promtail,-Loki,-Grafana-))
 - [🎞 Spring AOP](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Spring-AOP)
-- [:pager: Prometheus, Grafana](https://github.com/G-GCELL/api-server/wiki/Prometheus,-Grafana)
+- [:pager: Prometheus, Grafana](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Prometheus,-Grafana)
 ---
 
 [:dart: **트러블 슈팅**](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/%F0%9F%8E%AF-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)

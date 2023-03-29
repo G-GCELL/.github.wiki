@@ -40,7 +40,7 @@
 - [🧱 MinIO](https://github.com/G-GCELL/.github/wiki/MinIO)
 - [🔍 JaCoCo](https://github.com/G-GCELL/.github/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80)
 - [:8ball: QueryDSL](https://github.com/G-GCELL/.github/wiki/QueryDSL)
-- [🛫 Gitlab Ci](https://github.com/G-GCELL/.github/wiki/gitlab-ci)
+- [🛫 Gitlab CI](https://github.com/G-GCELL/.github/wiki/gitlab-ci)
 - [:cat2: Loki Stack](https://github.com/G-GCELL/.github/wiki/Loki-Stack-(-Promtail,-Loki,-Grafana-))
 - [🎞 Spring AOP](https://mentoring-gitlab.gabia.com/mentee/mentee_2023.01/team/weat/gcell-api-server/-/wikis/Spring-AOP)
 - [:pager: Prometheus, Grafana](https://github.com/G-GCELL/.github/wiki/Prometheus,-Grafana)

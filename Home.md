@@ -1,1 +1,9 @@
-Welcome to the .github wiki!
+## 1. 프로젝트 개요
+
+> 사용자가 필요한 조건에 따라 **엑셀 파일을 생성**하고 생성된 **엑셀 파일 조회, 이름 변경, 삭제가 가능한 시스템**을 개발한다.
+> 
+> 또한 대량의 데이터를 집계하고 **비동기적으로 Excel 파일을 다운로드** 할 수 있도록 기능을 개선한다.
+
+## 2. 프로젝트 일정
+### 프로젝트 마일스톤
+👉 [마일스톤](https://mentoring-gitlab.gabia.com/groups/mentee/mentee_2023.01/team/weat/-/milestones)

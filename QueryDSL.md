@@ -101,14 +101,8 @@ Q타입 클래스는 컴파일시 자동으로 생성되므로 버전관리가 �
 
 ![image](https://user-images.githubusercontent.com/84563221/228410031-70e72960-30d9-434d-9296-1f9b2b6be801.png)
 
-하지만, `커버링 인덱스`를 적용하기에 앞서 효과를 보기 위해서는 조회 결과의 데이터 수가 많아야 합니다. 정확히 얼마나 많은 데이터를 조회할 때 유의미한지 확인하기 위해 `1만 개` `10만 개` `100만 개` 의 데이터를 가지고 비교해보았습니다.
+하지만, `커버링 인덱스`를 적용하기에 앞서 효과를 보기 위해서는 조회 결과의 데이터 수가 많아야 합니다. 정확히 얼마나 많은 데이터를 조회할 때 유의미한지 확인하기 위해 `1만 개` `10만 개` 의 데이터를 가지고 비교해보았습니다.
 
-
-
-
-기존의 메서드의 경우 다음과 같은 쿼리가 나갑니다.
-
-![image](https://user-images.githubusercontent.com/84563221/228410045-d3f3f6ae-c193-43b9-92f6-931b9ce7bb19.png)
 
 **기존 쿼리**
 ```mysql
@@ -141,24 +135,13 @@ join (
         e1_0.excel_info_id asc
         limit 15 offset 2 ) as tmp on tmp.excel_info_id  = e.excel_info_id
 ```
+실제 쿼리 실행 시간은 `explain analyze`를 통해 각 쿼리 별 시간을 확인하고 모두 합친 값으로 하였습니다.
+ 
+> 1만 개 : 0.2초 (기존쿼리), 0.4초 (커버링 인덱스 쿼리)
 
+> 10만 개 : 1.2초 (기존쿼리), 0.15초 (커버링 인덱스 쿼리)
 
-**기존 쿼리 explain analyze 분석 결과**
+1만 개의 경우에 커버링 인덱스를 탔지만, 오히려 느리다는 결과가 나왔습니다. 조회 결과의 데이터가 작을수록 `커버링 인덱스` 나 그냥 인덱스나 쿼리 실행 시간의 큰 차이가 없고 `커버링 인덱스` 를 적용하기 위해서 들어가는 `join`문으로 오히려 더 느린 결과라고 볼 수 있습니다.
 
-```text
--> Limit/Offset: 15/2 row(s)  (cost=208146.65 rows=15) (actual time=13.587..13.593 rows=15 loops=1)
-    -> Index lookup on e1_0 using covering_index1 (member_id=2)  (cost=208146.65 rows=196042) (actual time=13.582..13.589 rows=17 loops=1)
-```
-기존 쿼리의 경우, 논클러스터링 인덱스, 클러스터링 인덱스를 통해 데이터 블록에 직접 접근하여 1만 개의 데이터를 읽고 정렬한 뒤 페이징 처리를 합니다.
-<br>
-**커버링 인덱스 적용 쿼리 explain analyze 분석 결과**
+데이터의 컬럼의 개수나 데이터베이스의 설정 상태에 따라 결과가 다르겠지만, 현재 조회에 사용하는 테이블은 데이터가 10만 개만 되어도 성능 향상을 확인할 수 있었습니다.
 
-```text
--> Nested loop inner join  (cost=20206.90 rows=15) (actual time=0.086..0.168 rows=15 loops=1)
-    -> Table scan on tmp  (cost=20186.48..20188.99 rows=15) (actual time=0.065..0.067 rows=15 loops=1)
-        -> Materialize  (cost=20186.30..20186.30 rows=15) (actual time=0.063..0.063 rows=15 loops=1)
-            -> Limit/Offset: 15/2 row(s)  (cost=20184.80 rows=15) (actual time=0.036..0.039 rows=15 loops=1)
-                -> Covering index lookup on e1_0 using covering_index1 (member_id=2)  (cost=20184.80 rows=196042) (actual time=0.034..0.037 rows=17 loops=1)
-    -> Single-row index lookup on e using PRIMARY (excel_info_id=tmp.excel_info_id)  (cost=0.97 rows=1) (actual time=0.007..0.007 rows=1 loops=15)
-```
-커버링 인덱스 쿼리의 경우, 논클러스터링 인덱스, 클러스터링 인덱스를 1만 개의 데이터를 읽고 나온 pk로 조회를 합니다.

@@ -136,10 +136,72 @@ join (
         limit 15 offset 2 ) as tmp on tmp.excel_info_id  = e.excel_info_id
 ```
 실제 쿼리 실행 시간은 `explain analyze`를 통해 각 쿼리 별 시간을 확인하고 모두 합친 값으로 하였습니다.
- 
-> 1만 개 : 0.2초 (기존쿼리), 0.4초 (커버링 인덱스 쿼리)
 
-> 10만 개 : 1.2초 (기존쿼리), 0.15초 (커버링 인덱스 쿼리)
+쿼리 구문 별 데이터들은 다음을 의미합니다.
+
+- **actual time** : 첫번째 열을 얻는데 걸린 시간 ~ 모든 열을 얻는데 걸린 시간
+- **row** : 읽어드린 열의 개수
+- **loops** : 반복 회수
+
+> 1만 개 
+
+**기존 쿼리**
+```text
+-> Limit: 15 row(s)  (cost=19658.49 rows=15) (actual time=0.107..0.110 rows=15 loops=1)
+    -> Index lookup on e1_0 using covering_index (member_id=100)  (cost=19658.49 rows=18488) (actual time=0.106..0.108 rows=15 loops=1)
+```
+
+**커버링 인덱스 쿼리**
+```text
+-> Nested loop inner join  (cost=123.76 rows=15) (actual time=0.288..0.314 rows=15 loops=1)
+    -> Table scan on tmp  (cost=104.75..107.26 rows=15) (actual time=0.040..0.042 rows=15 loops=1)
+        -> Materialize  (cost=104.57..104.57 rows=15) (actual time=0.039..0.039 rows=15 loops=1)
+            -> Limit: 15 row(s)  (cost=103.07 rows=15) (actual time=0.027..0.029 rows=15 loops=1)
+                -> Covering index lookup on e1_0 using covering_index (member_id=1)  (cost=103.07 rows=1000) (actual time=0.027..0.028 rows=15 loops=1)
+    -> Single-row index lookup on e using PRIMARY (excel_info_id=tmp.excel_info_id)  (cost=1.01 rows=1) (actual time=0.018..0.018 rows=1 loops=15)
+```
+
+
+> 10만 개
+
+**기존 쿼리**
+
+```text
+-> Limit: 15 row(s)  (cost=173530.42 rows=15) (actual time=11.273..11.277 rows=15 loops=1)
+    -> Index lookup on e1_0 using covering_index (member_id=2)  (cost=173530.42 rows=174278) (actual time=11.271..11.274 rows=15 loops=1)
+```
+
+**커버링 인덱스 쿼리**
+
+```text
+-> Nested loop inner join  (cost=17788.31 rows=15) (actual time=0.055..0.086 rows=15 loops=1)
+    -> Table scan on tmp  (cost=17769.85..17772.36 rows=15) (actual time=0.039..0.040 rows=15 loops=1)
+        -> Materialize  (cost=17769.67..17769.67 rows=15) (actual time=0.038..0.038 rows=15 loops=1)
+            -> Limit: 15 row(s)  (cost=17768.17 rows=15) (actual time=0.026..0.028 rows=15 loops=1)
+                -> Covering index lookup on e1_0 using covering_index (member_id=2)  (cost=17768.17 rows=174278) (actual time=0.026..0.027 rows=15 loops=1)
+    -> Single-row index lookup on e using PRIMARY (excel_info_id=tmp.excel_info_id)  (cost=0.97 rows=1) (actual time=0.003..0.003 rows=1 loops=15)
+
+```
+
+> 100만 개
+
+**기존 쿼리**
+
+```text
+-> Limit: 15 row(s)  (cost=357305.78 rows=15) (actual time=0.634..0.638 rows=15 loops=1)
+    -> Index lookup on e1_0 using covering_index (member_id=101)  (cost=357305.78 rows=2006522) (actual time=0.633..0.636 rows=15 loops=1)
+```
+
+**커버링 인덱스 쿼리**
+
+```text
+-> Nested loop inner join  (cost=204558.94 rows=15) (actual time=0.059..0.103 rows=15 loops=1)
+    -> Table scan on tmp  (cost=204540.43..204542.94 rows=15) (actual time=0.045..0.046 rows=15 loops=1)
+        -> Materialize  (cost=204540.25..204540.25 rows=15) (actual time=0.043..0.043 rows=15 loops=1)
+            -> Limit: 15 row(s)  (cost=204538.75 rows=15) (actual time=0.029..0.032 rows=15 loops=1)
+                -> Covering index lookup on e1_0 using covering_index (member_id=101)  (cost=204538.75 rows=2006522) (actual time=0.028..0.031 rows=15 loops=1)
+    -> Single-row index lookup on e using PRIMARY (excel_info_id=tmp.excel_info_id)  (cost=0.97 rows=1) (actual time=0.003..0.004 rows=1 loops=15)
+```
 
 1만 개의 경우에 커버링 인덱스를 탔지만, 오히려 느리다는 결과가 나왔습니다. 조회 결과의 데이터가 작을수록 `커버링 인덱스` 나 그냥 인덱스나 쿼리 실행 시간의 큰 차이가 없고 `커버링 인덱스` 를 적용하기 위해서 들어가는 `join`문으로 오히려 더 느린 결과라고 볼 수 있습니다.
 
